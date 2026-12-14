@@ -1,0 +1,167 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 822178fcfe1777c48b920c43bc32ceda, type: 3}
+  m_Name: VO_Historia_Banco
+  m_EditorClassIdentifier: 
+  Lines:
+  - Id: SOL_01
+    Speaker: "Soldado"
+    Text: "Ren, despierta. El capitán te está llamando. Es una misión importante."
+    Clip: {fileID: 8300000, guid: bf5ec6256492e6c1edc1aa48684e03e4, type: 3}
+  - Id: REN_20
+    Speaker: "Ren"
+    Text: "Está bien. Enseguida."
+    Clip: {fileID: 8300000, guid: dcb7d3a9a7725fc85f73d4500084f994, type: 3}
+  - Id: CAP_20
+    Speaker: "Capitán"
+    Text: "Ren. Sin rodeos: tu misión es rescatar a Zoe."
+    Clip: {fileID: 8300000, guid: d91be7a63ddb5260392539519c0a9b86, type: 3}
+  - Id: REN_21
+    Speaker: "Ren"
+    Text: "¿Zoe? ¿Saben dónde está?"
+    Clip: {fileID: 8300000, guid: 16adc505827c924aa41abdc9703a7146, type: 3}
+  - Id: CAP_21
+    Speaker: "Capitán"
+    Text: "Lo más probable es que en el mundo de hielo. Yo te llevo hasta la cueva del portal. Andando."
+    Clip: {fileID: 8300000, guid: 3754b5c04389b7b4658e45710fb87ea8, type: 3}
+  - Id: CAP_22
+    Speaker: "Capitán"
+    Text: "Esta guerra ya dura demasiado. Desde que se abrieron los portales no hemos tenido un año de paz."
+    Clip: {fileID: 8300000, guid: 53c81327da430f5bc557fcc80e28bd23, type: 3}
+  - Id: CAP_23
+    Speaker: "Capitán"
+    Text: "Zoe lleva un mes desaparecida. Cualquier otro ya estaría muerto… pero ella no es cualquiera."
+    Clip: {fileID: 8300000, guid: 8e76c49db77cf18e09a60240fd185c5b, type: 3}
+  - Id: REN_22
+    Speaker: "Ren"
+    Text: "¿Por qué yo?"
+    Clip: {fileID: 8300000, guid: 16a29c86b95467496523a055fae4381b, type: 3}
+  - Id: CAP_24
+    Speaker: "Capitán"
+    Text: "Porque confío en ti. Eres fuerte, y tienes ese poder que nadie más tiene."
+    Clip: {fileID: 8300000, guid: 6d6d804de1106a1ef483276bd172a290, type: 3}
+  - Id: REN_23
+    Speaker: "Ren"
+    Text: "…Ese poder."
+    Clip: {fileID: 8300000, guid: a97ef61a66de6132ae01129e1dacc111, type: 3}
+  - Id: REN_24
+    Speaker: "Ren"
+    Text: "Capitán… me gustaría aprender su estilo de combate."
+    Clip: {fileID: 8300000, guid: 02ec48fb3c8237ac4a0f284c62288b3b, type: 3}
+  - Id: CAP_25
+    Speaker: "Capitán"
+    Text: "Para eso necesitas una gran concentración."
+    Clip: {fileID: 8300000, guid: d62dc78d9219c72cde825ad64ed57f56, type: 3}
+  - Id: SOL_02
+    Speaker: "Soldado"
+    Text: "Capitán. Todo tranquilo… demasiado tranquilo."
+    Clip: {fileID: 8300000, guid: 72e18ea72bd6f81889ff1e271e62582b, type: 3}
+  - Id: CAP_26
+    Speaker: "Capitán"
+    Text: "Entramos juntos. Nadie se separa."
+    Clip: {fileID: 8300000, guid: b251d529a241c26b52146456d48584e2, type: 3}
+  - Id: CAP_27
+    Speaker: "Capitán"
+    Text: "¡Emboscada! ¡A cubierto!"
+    Clip: {fileID: 8300000, guid: 8e5c515ecad72b21bfb1f5a71760419e, type: 3}
+  - Id: SOL_03
+    Speaker: "Soldado"
+    Text: "¡Ren!"
+    Clip: {fileID: 8300000, guid: 52304711b70ea872fca500162c883037, type: 3}
+  - Id: REN_25
+    Speaker: "Ren"
+    Text: "¿Cuánto tiempo estuve inconsciente?"
+    Clip: {fileID: 8300000, guid: 976cd0bb38cc025d1eaaa650263c009f, type: 3}
+  - Id: REN_26
+    Speaker: "Ren"
+    Text: "Huellas… y sangre. No es de ellos. Espero."
+    Clip: {fileID: 8300000, guid: 1b611b80a8b8d25a86b48868367961c5, type: 3}
+  - Id: REN_27
+    Speaker: "Ren"
+    Text: "Esa voz otra vez… No. Ahora no."
+    Clip: {fileID: 8300000, guid: 3d8610f709f89418cce676fe0da610d1, type: 3}
+  - Id: ZOE_01
+    Speaker: "Zoe"
+    Text: "…¿Ren? ¿Eres tú de verdad?"
+    Clip: {fileID: 8300000, guid: 1da8135268135c249af52172ca583907, type: 3}
+  - Id: REN_28
+    Speaker: "Ren"
+    Text: "Vamos a sacarte de aquí."
+    Clip: {fileID: 8300000, guid: ca94db43eac88e82ac6a9b35f595607e, type: 3}
+  - Id: SOL_04
+    Speaker: "Soldado"
+    Text: "¡Ren! ¡Estás vivo! ¡Ayúdanos, no dejan de salir!"
+    Clip: {fileID: 8300000, guid: ef53ea5500ecb44b4339b47358a6b560, type: 3}
+  - Id: CAP_28
+    Speaker: "Capitán"
+    Text: "Estamos heridos. Volvemos a la ciudad."
+    Clip: {fileID: 8300000, guid: fd6013cd3decb4ee8b796958cd251e8c, type: 3}
+  - Id: REN_29
+    Speaker: "Ren"
+    Text: "Yo me encargo. ¡Ustedes huyan!"
+    Clip: {fileID: 8300000, guid: de2b7f4649abc78323efbf486a9b785e, type: 3}
+  - Id: CAP_29
+    Speaker: "Capitán"
+    Text: "Confío en ti."
+    Clip: {fileID: 8300000, guid: 97abf43ee5b2349c41c039620a0ab4d0, type: 3}
+  - Id: REN_30
+    Speaker: "Ren"
+    Text: "¡Cruza! ¡Diles que cierren el paso!"
+    Clip: {fileID: 8300000, guid: 620a33bd324eaedebf6cee2ce478b404, type: 3}
+  - Id: ZOE_02
+    Speaker: "Zoe"
+    Text: "¡No pienso dejarte!"
+    Clip: {fileID: 8300000, guid: b0e59d09ded8fcfc4fd468165a124d1a, type: 3}
+  - Id: REN_31
+    Speaker: "Ren"
+    Text: "¡Vete!"
+    Clip: {fileID: 8300000, guid: c9d5e1d2f9e1b62b09b278ce525c81a3, type: 3}
+  - Id: CAP_30
+    Speaker: "Capitán"
+    Text: "Tranquila. Te encontramos al otro lado del portal, inconsciente."
+    Clip: {fileID: 8300000, guid: 7fc883ce2ce9713c6431a70a6daabe7f, type: 3}
+  - Id: ZOE_03
+    Speaker: "Zoe"
+    Text: "¿Y Ren?"
+    Clip: {fileID: 8300000, guid: b1df7bfa6c1fb12b7d35a563a8071b1b, type: 3}
+  - Id: CAP_31
+    Speaker: "Capitán"
+    Text: "…No volvió."
+    Clip: {fileID: 8300000, guid: 0da1e01a0e352c71df72e491613be426, type: 3}
+  - Id: ZOE_04
+    Speaker: "Zoe"
+    Text: "Entonces voy por él."
+    Clip: {fileID: 8300000, guid: 4ec7dcd33e327a70a6eb4085937d6ed3, type: 3}
+  - Id: CAP_32
+    Speaker: "Capitán"
+    Text: "Estás herida."
+    Clip: {fileID: 8300000, guid: d3799813f3e07fabdb7000965e9a7c8d, type: 3}
+  - Id: ZOE_05
+    Speaker: "Zoe"
+    Text: "Él se quedó por mí."
+    Clip: {fileID: 8300000, guid: 7f65ca25bda25935c0a4cf28d7112dbb, type: 3}
+  - Id: CAP_33
+    Speaker: "Capitán"
+    Text: "Buena suerte, Zoe. Tráelo de vuelta."
+    Clip: {fileID: 8300000, guid: 510253b1b8bf1989d2d5bf92dd13467b, type: 3}
+  - Id: ZOE_06
+    Speaker: "Zoe"
+    Text: "Te dije que no pensaba dejarte."
+    Clip: {fileID: 8300000, guid: 9257babc24b5980559578653923bbc9b, type: 3}
+  - Id: REN_32
+    Speaker: "Ren"
+    Text: "…Zoe. Llegaste."
+    Clip: {fileID: 8300000, guid: 2d2995b879676d8516e0c560a54fe79f, type: 3}
+  - Id: ZOE_07
+    Speaker: "Zoe"
+    Text: "¡De pie, Ren! Este es grande."
+    Clip: {fileID: 8300000, guid: 490654d8c6fa34c2ad48490d3d1b7c0e, type: 3}

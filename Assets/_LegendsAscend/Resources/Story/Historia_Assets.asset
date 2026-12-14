@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c60e1840281a77b6bda3b990f1638ba5, type: 3}
+  m_Name: Historia_Assets
+  m_EditorClassIdentifier: 
+  Cast: {fileID: 11400000, guid: 7b508de71eef17c816197eb7e7f2ffb7, type: 2}
+  Zoe: {fileID: 2332577170919278252, guid: d57366af3c266a04dbac98b9d2e9d0f2, type: 3}
+  Ren: {fileID: 315370534619235012, guid: 2531949b0ca399541874b5ac5be2df51, type: 3}
+  ElfHealth: 90
+  YetiHealth: 810
+  MinotaurHealth: 800
+  AllyDamage: 24
+  AllyInterval: 2.5
+  EscortSpeed: 3.5
+  AmbientInterval: 12

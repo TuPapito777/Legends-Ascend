@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e96d923c24da4cce8a3acd2e45f709a9, type: 3}
+  m_Name: FistComboSettings
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.FistCombo.FistComboSettings
+  StyleId: fists.basic
+  DisplayName: Puños
+  AbilityIds: []
+  Blows:
+  - Clip: FistCombo/Clips/Protagonista_FistBasic1_G
+    Impacts:
+    - 0.38
+    Damage:
+    - 10
+    RecoveryStart: 0.57
+    NaturalEnd: 0.73
+    Speed: 1.3
+    Lunge: 0.12
+    Hitstop: 0.045
+  - Clip: FistCombo/Clips/Protagonista_FistBasic2_G
+    Impacts:
+    - 0.25
+    Damage:
+    - 12
+    RecoveryStart: 0.47
+    NaturalEnd: 0.6
+    Speed: 1.2
+    Lunge: 0.12
+    Hitstop: 0.05
+  - Clip: FistCombo/Clips/Protagonista_FistBasic3_G
+    Impacts:
+    - 0.27
+    - 0.44
+    - 0.61
+    - 0.77
+    Damage:
+    - 4
+    - 4
+    - 4
+    - 4
+    RecoveryStart: 0.9
+    NaturalEnd: 1.05
+    Speed: 1.15
+    Lunge: 0.25
+    Hitstop: 0.035
+  Binding: <Mouse>/leftButton
+  RequireLockedCursor: 1
+  BlendIn: 0.07
+  BlendOut: 0.22
+  ChainCrossfade: 0.08
+  InputBuffer: 0.35
+  SourceHipsHeight: 0.553
+  MinGap: 0.85
+  AutoAim: 1
+  AutoAimRange: 3
+  AutoAimAngle: 75
+  Radius: 0.8
+  Forward: 0.75
+  Height: 1.05
+  HitMask:
+    serializedVersion: 2
+    m_Bits: 4294967295

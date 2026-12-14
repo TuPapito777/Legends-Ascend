@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Pasto_Asteria
+  m_Shader: {fileID: 4800000, guid: cd9f38089eb9c364ea26fc85f738207a, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _BendStrength: 0.5
+    - _BladeVariation: 0.18
+    - _ColorFadeEnd: 75
+    - _ColorFadeStart: 28
+    - _EdgeDarken: 0.18
+    - _EmissionPulse: 0
+    - _EmissionScale: 0.15
+    - _EmissionTip: 4
+    - _Flutter: 1
+    - _FrostAmount: 0
+    - _FrostSparkle: 0
+    - _GroundBlend: 0.8
+    - _HeatShimmer: 0
+    - _HeatShimmerSpeed: 22
+    - _MacroScale: 0.028
+    - _MacroStrength: 0.7
+    - _MidHeight: 0.45
+    - _Saturation: 1
+    - _ShadeHeight: 0.38
+    - _ShadeSoftness: 0.06
+    - _ShadeThreshold: 0.5
+    - _ShrinkEnd: 80
+    - _ShrinkJitter: 8
+    - _ShrinkStart: 52
+    - _SkyFill: 0.45
+    - _Stiffness: 0
+    - _ThinAmount: 0.4
+    - _ThinEnd: 60
+    - _ThinStart: 25
+    - _ThinWiden: 0.3
+    - _Translucency: 0.9
+    - _WindAmplitude: 1.1
+    - _WindSpeed: 1.6
+    m_Colors:
+    - _BaseColor: {r: 0.27, g: 0.57, b: 0.16, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _FrostColor: {r: 0.95, g: 0.97999996, b: 1, a: 1}
+    - _GroundTint: {r: 1, g: 1, b: 1, a: 1}
+    - _GustColor: {r: 0.09999997, g: 0.10999996, b: 0.04, a: 1}
+    - _MacroCool: {r: 0.22, g: 0.55, b: 0.38, a: 1}
+    - _MacroWarm: {r: 0.95, g: 0.95, b: 0.4, a: 1}
+    - _RootColor: {r: 0.12, g: 0.28, b: 0.1, a: 1}
+    - _ShadeColor: {r: 0.58, g: 0.7, b: 0.8, a: 1}
+    - _TipColor: {r: 0.72, g: 0.96, b: 0.33, a: 1}
+    - _TipHighlight: {r: 0.14, g: 0.16, b: 0.05, a: 1}
+    - _TranslucencyColor: {r: 1, g: 0.93, b: 0.41999996, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

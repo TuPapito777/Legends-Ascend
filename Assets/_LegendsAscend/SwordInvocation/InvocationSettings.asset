@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4df9a09a902e05e4f93f0209f23f2001, type: 3}
+  m_Name: InvocationSettings
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Presentation.SwordInvocation.SwordInvocationSettings
+  Binding: <Keyboard>/2
+  BindingCombate: <Keyboard>/1
+  InvocationClip: {fileID: -623603649343465320, guid: 111352ae4a2dbfa45a818191924b1f05, type: 3}
+  AppearanceTime: 1.05
+  GrabTime: 1.72
+  BlendTime: 0.18
+  FloatOffset: {x: 0.08, y: 0.08, z: 0}
+  Layer: Sword Invocation
+  SummonState: Sword Invocation.Summon
+  IdleState: Sword Invocation.Armed Idle
+  AllowWhileMoving: 1
+  MovingAppearanceTime: 0.04
+  MovingGrabTime: 0.22
+  MovingBladeDir: {x: 0.22, y: -0.62, z: -0.68}
+  LowInvocationWhenIdle: 1
+  LowGripOffset: {x: 0.3, y: -0.82, z: 0.22}
+  LowReachTime: 0.26
+  LowToShoulderTime: 0.52

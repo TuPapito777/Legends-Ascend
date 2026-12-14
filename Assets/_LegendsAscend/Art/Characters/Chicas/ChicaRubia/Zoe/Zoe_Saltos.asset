@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 984b6b6d1d5b96745addbdbb03b00a57, type: 3}
+  m_Name: Zoe_Saltos
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.JumpFlip.JumpFlipSettings
+  Enabled: 1
+  RunningJump: {fileID: -6039071518748768526, guid: 5284d02d8e9a29649b401eb9034ddb53, type: 3}
+  RunningJumpMirror: {fileID: -6039071518748768526, guid: 5284d02d8e9a29649b401eb9034ddb53, type: 3}
+  FrontTwistFlip: {fileID: -7825507872623503728, guid: 0053092b5e7ca7e4d996dbc54f0d513b, type: 3}
+  RunMinTakeoffSpeed: 1.6593018
+  RunTakeoffFrame: 1.5
+  RunLandFrame: 19.2
+  RunBlendIn: 0.06
+  RunLandBlendOut: 0.1
+  RunIdleBlendOut: 0.14
+  RunPhaseAfterNormal: 0.63
+  RunPhaseAfterMirror: 0.63
+  RunPhaseCrossFade: 0.1
+  RunCycleSeconds: 0.7
+  StaticToRunWindow: 0.25
+  StaticToRunInput: 0.5
+  StaticToRunBlend: 0.12
+  FlipTakeoffFrame: 7
+  FlipLandFrame: 25
+  FlipBlendIn: 0.08
+  FlipMaxProgressRate: 3
+  RecoverMoveRate: 2.2
+  RecoverMoveFadeFrame: 29
+  RecoverMoveFade: 0.16
+  RunPhaseAfterFlip: 0.27
+  RecoverIdleRate: 1.2
+  RecoverIdleHoldFrame: 31
+  RecoverIdleFade: 0.3
+  RecoverInputCutFade: 0.12
+  InterruptFade: 0.08

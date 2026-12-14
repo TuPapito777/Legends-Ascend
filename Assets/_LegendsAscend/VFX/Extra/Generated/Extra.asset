@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab2ac603765a2e74198d373ab8dab3f0, type: 3}
+  m_Name: Extra
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Vfx.Extra.ExtraVfxProfile
+  InvocationCircle: {fileID: 11400000, guid: d8a24c4a83b56ce408d9f6fd08557f83, type: 2}
+  HandEnergy: {fileID: 11400000, guid: 426cb88afd8d02b46ac506ca22636698, type: 2}
+  GrabFlash: {fileID: 11400000, guid: 4a94b5949a94bf340bd8fe7e53b2f06f, type: 2}
+  DragonPortal: {fileID: 11400000, guid: ccb58485c393542458c188554c662ec5, type: 2}
+  FinalExplosion: {fileID: 11400000, guid: bf6b7b57df94a35498f3bff6d187d53e, type: 2}
+  DarkSmoke: {fileID: 11400000, guid: b0436f195f0ea634ab3c0d8d04eae0ea, type: 2}
+  EnemyStuck: {fileID: 11400000, guid: b06b1563daec9cc4ab7e3d26b1faf3da, type: 2}
+  Recall: {fileID: 11400000, guid: 35da0e888a9fde24183494397f127637, type: 2}
+  Swing: {fileID: 11400000, guid: ecb7baf9e8d34f74db12c8510f30ff5e, type: 2}
+  Landing: {fileID: 11400000, guid: a5fda8ad1bcb5a349ae8e8476dbd59b7, type: 2}
+  HardLandingSpeed: 11
+  FastWindSpeed: 999
+  WindMultiplier: 0.35
+  CameraFx: 1
+  Wind: 1
+  CameraIntensity: 0.62
+  PostIntensity: 0.35
+  FinalShake: 0.012
+  StuckShake: 0.003
+  LandingShake: 0.02
+  ComboShake: 0.004
+  DragonFov: 3
+  ArrivalFov: -2
+  ReleaseFov: 0.65
+  PunchDuration: 0.32
+  AmbientRate: 10
+  GustInterval: 4
+  PlayerWindInterval: 0.18
+  WindDirection: {x: 1, y: 0, z: 0.3}
+  WindForce: 0.35
+  Turbulence: 0.2
+  PulseMagnitude: 0.3
+  PulseFrequency: 0.2

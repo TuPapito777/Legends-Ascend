@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44e7d49a38690064f879c88d97f652cd, type: 3}
+  m_Name: ImpactPresentation
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Combat.CombatImpactSettings
+  Normal: {fileID: 11400000, guid: 0f56dc70fd1d1494db1b88f318ae896c, type: 2}
+  Critical: {fileID: 11400000, guid: bf6b7b57df94a35498f3bff6d187d53e, type: 2}
+  Wave: {fileID: 11400000, guid: 802a1ad315a7f8147963da3bdc6be643, type: 2}
+  BoltMaterial: {fileID: 2100000, guid: 07190dfb9f4896f4dacb74f781d392eb, type: 2}
+  RockMaterial: {fileID: 2100000, guid: 39b7491b8353f4547ae566e3c5a6679a, type: 2}
+  Slots: 6
+  Rocks: 16
+  NormalSeconds: 0.12
+  CriticalSeconds: 0.24
+  WaveRadius: 2.2
+  Violet: {r: 1.1, g: 0.08, b: 2.8, a: 1}

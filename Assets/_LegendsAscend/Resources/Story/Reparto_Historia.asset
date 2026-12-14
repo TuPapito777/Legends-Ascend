@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c35f7566e1a80694ca653cdda212a8cb, type: 3}
+  m_Name: Reparto_Historia
+  m_EditorClassIdentifier: 
+  Entries:
+  - Name: "Capitán"
+    Prefab: {fileID: 3898463809518529220, guid: 00878d1d9c02274419c90556fdc7f4c4, type: 3}
+    Scale: 1
+  - Name: "Kota"
+    Prefab: {fileID: 3266023341285106206, guid: 162b26b771937f24f83cf20808337a0b, type: 3}
+    Scale: 1
+  - Name: "Shin"
+    Prefab: {fileID: 3266023341285106206, guid: 162b26b771937f24f83cf20808337a0b, type: 3}
+    Scale: 1
+  - Name: "Tomo"
+    Prefab: {fileID: 3266023341285106206, guid: 162b26b771937f24f83cf20808337a0b, type: 3}
+    Scale: 1
+  - Name: "Zoe"
+    Prefab: {fileID: 2332577170919278252, guid: d57366af3c266a04dbac98b9d2e9d0f2, type: 3}
+    Scale: 1
+  - Name: "Ren"
+    Prefab: {fileID: 315370534619235012, guid: 2531949b0ca399541874b5ac5be2df51, type: 3}
+    Scale: 1

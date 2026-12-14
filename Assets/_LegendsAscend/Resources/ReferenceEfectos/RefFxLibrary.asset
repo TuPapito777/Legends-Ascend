@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbe948c99afc11d4089d6ce086483c2a, type: 3}
+  m_Name: RefFxLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Vfx.ReferenceEfectos.RefFxLibrary
+  Energy: {fileID: 4800000, guid: 38d1e9cbead469f44976007938004d17, type: 3}
+  Glow: {fileID: 4800000, guid: 4aff10964361df9499f74ae587230285, type: 3}
+  Shadow: {fileID: 4800000, guid: 5dd960711b11f3b469dc812e780a3201, type: 3}
+  ScreenWarp: {fileID: 4800000, guid: 7d9b5814e2a7c714a949e821f0fba7f8, type: 3}
+  Halo: {r: 2.6, g: 0.3, b: 5.4, a: 1}
+  Core: {r: 8.5, g: 6.5, b: 10, a: 1}
+  Deep: {r: 0.7, g: 0.04, b: 1.7, a: 1}
+  Wind: {r: 2.5, g: 1.7, b: 3.2, a: 1}
+  Smoke: {r: 0.06, g: 0.035, b: 0.075, a: 0.55}
+  Ink: {r: 0.008, g: 0.004, b: 0.012, a: 0.93}
+  MaxLines: 140
+  MaxQuads: 40
+  MaxMeshes: 18
+  MaxLights: 5

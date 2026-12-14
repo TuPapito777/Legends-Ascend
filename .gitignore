@@ -1,0 +1,47 @@
+# Unity generated caches and machine-local state
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Bb]uild/
+/[Bb]uilds/
+/[Uu]ser[Ss]ettings/*
+!/UserSettings/Search.index
+/.vs/
+/.idea/
+/.codex/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.opendb
+*.VC.db
+*.pdb
+# Local credentials
+.env
+.env.*
+*.pem
+*.key
+**/auth.json
+**/credentials.json
+
+# Temporales de herramientas
+/.tmp/
+
+# Papelera local del proyecto (obsoletos recuperables; ver _Papelera/LEEME.md)
+/_Papelera/
+
+# Evidencias y material local
+/Docs/QAUnity/
+/ArtSource/
+/Backups/
+/Referencias_Videos/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+*.log
+*.zip
+
+/.vsconfig

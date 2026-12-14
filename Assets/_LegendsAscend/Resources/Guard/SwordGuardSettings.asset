@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 300f1653dd3ff8d46bcfe5bb4595cf34, type: 3}
+  m_Name: SwordGuardSettings
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Presentation.SwordCombo.SwordGuardSettings
+  Binding: <Mouse>/rightButton
+  IdleClip: {fileID: -623603649343465320, guid: 3f419473092307747a7b538fa13ddf81, type: 3}
+  ReactClip: {fileID: -623603649343465320, guid: 9f2957ae6c19b9b44bf661262ebf6269, type: 3}
+  BlendIn: 0.32
+  BlendOut: 0.3
+  ReactBlend: 0.05
+  ReactOutBlend: 0.12
+  ReactSpeed: 1
+  FrontHalfAngle: 90
+  FaceCameraSpeed: 0
+  FaceAttackerSpeed: 900
+  PushDistance: 0.22
+  PushTime: 0.14
+  PalmLift: 0.035
+  BladeToPalm: 1
+  MaxWristTurn: 45
+  ElbowDown: 0.7
+  FlatToFront: 0.6
+  LeftHandOnBlade: 1
+  PalmRange: {x: 0.3, y: 0.8}
+  BladeLength: 1.1
+  Effects: 1
+  EffectIntensity: 1

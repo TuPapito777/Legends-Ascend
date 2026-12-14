@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b57cde76f536b3488b5e62b303f8881, type: 3}
+  m_Name: AscensionBodyAuraProfile
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Vfx.Ascension.AscensionBodyAuraProfile
+  FlameMaterial: {fileID: 2100000, guid: 5531513dfba35a746b09dbc5ec47a415, type: 2}
+  TongueMaterial: {fileID: 2100000, guid: 8360543b7e81acc4b889593275db13cb, type: 2}
+  SmokeMaterial: {fileID: 2100000, guid: 24313c1d7afd98841a7d0b7a3543023d, type: 2}
+  EmberMaterial: {fileID: 2100000, guid: 76518991c6bc1af45a25de466898e5d3, type: 2}
+  DebrisMaterial: {fileID: 2100000, guid: 7204fc3da946c4a4da828b609c5fcb4d, type: 2}
+  GroundGlowMaterial: {fileID: 2100000, guid: 59297e92b622a42449b64d5ef4afd898, type: 2}
+  ShellMaterial: {fileID: 0}
+  ShellDarkMaterial: {fileID: 0}
+  ShellDriftSeconds: 0.12
+  FadeIn: 0.35
+  FadeOut: 0.3
+  StartAtExplosion: 1
+  StartAtTime: 0.2
+  TransformScale: 2.3
+  TransformSettle: 0.6
+  BodyThickness: 1
+  LegWeight: 0.35
+  SilhouetteBias: 0.8
+  FlameRate: 215
+  FlameLifetime: {x: 0.28, y: 0.46}
+  FlameSize: {x: 0.16, y: 0.28}
+  FlameRise: {x: 0.7, y: 1.4}
+  FlameTint: {r: 1, g: 1, b: 1, a: 1}
+  TongueRate: 40
+  TongueLifetime: {x: 0.22, y: 0.34}
+  TongueSize: {x: 0.1, y: 0.18}
+  TongueRise: {x: 1, y: 1.8}
+  SmokeRate: 55
+  SmokeLifetime: {x: 0.45, y: 0.8}
+  SmokeSize: {x: 0.16, y: 0.3}
+  SmokeRise: {x: 0.5, y: 1}
+  SmokeLimbBias: 0.45
+  EmberRate: 26
+  EmberLifetime: {x: 0.6, y: 1.1}
+  EmberSize: {x: 0.018, y: 0.04}
+  EmberRise: {x: 1.2, y: 2.4}
+  EmberColor: {r: 2.2, g: 0.6, b: 4.5, a: 1}
+  DarkEmberFraction: 0.2
+  DebrisRate: 16
+  DebrisLifetime: {x: 0.9, y: 1.6}
+  DebrisSize: {x: 0.06, y: 0.16}
+  DebrisRise: {x: 0.7, y: 1.6}
+  DebrisOutward: {x: 0.9, y: 2.4}
+  DebrisGravity: 0.9
+  UseGroundColor: 1
+  DustMaterial: {fileID: 2100000, guid: a94521f733b69fb4aa40e48aa58f908e, type: 2}
+  DustRate: 30
+  DustLifetime: {x: 1, y: 1.8}
+  DustSize: {x: 0.55, y: 1.15}
+  DustOutward: {x: 1, y: 2}
+  DustSwirl: 0.9
+  DustLift: 0.24
+  DustColor: {r: 0.8, g: 0.76, b: 0.72, a: 1}
+  DustGroundTint: 0.35
+  WindMaterial: {fileID: 2100000, guid: 1ba6fa4e706414b42844c239d58f2760, type: 2}
+  WindRate: 12
+  WindLifetime: {x: 0.45, y: 0.75}
+  WindRadius: {x: 0.45, y: 1.2}
+  WindSpeed: {x: 2.5, y: 4.5}
+  WindOrbit: 3.5
+  WindTrail: 0.45
+  WindSize: {x: 0.03, y: 0.05}
+  WindColor: {r: 1.1, g: 1.05, b: 1.15, a: 1}
+  DebrisRing: {x: 0.3, y: 0.9}
+  DebrisMaxSpeed: 3
+  DragPerSpeed: 0.22
+  MaxDrag: 2.4
+  DragSharpness: 9
+  WallPush: 0.9
+  WallProbe: 0.9
+  LightColor: {r: 0.62, g: 0.18, b: 1, a: 1}
+  LightIntensity: 3.2
+  LightRange: 3.6
+  GroundLightIntensity: 2.2
+  GroundLightRange: 2.2
+  LightFlicker: 0.35
+  WallLightScale: 0.4
+  LightFlickerSpeed: 9
+  GroundGlowSize: 1.4
+  GroundGlowMaxHeight: 2.5
+  GroundGlowColor: {r: 0.9, g: 0.25, b: 1.8, a: 1}
+  MaxFlames: 160
+  MaxSmoke: 80
+  MaxEmbers: 60
+  MaxDebris: 40
+  MaxDust: 80
+  MaxWind: 30

@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2284985344300202477
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7656755873350473528}
+  - component: {fileID: 8810515388923170916}
+  m_Layer: 0
+  m_Name: DarkAura
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7656755873350473528
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2284985344300202477}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8810515388923170916
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2284985344300202477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2dfba3b9d59fc845927ff2756f68369, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Vfx.AuraDark.DarkAuraVfx
+  GenerationVersion: 3
+  Hip: {fileID: 0}
+  AuraCage: {fileID: -2454727180422547502, guid: 4e0e0b879bc0da849b73e38289b51ef3, type: 3}
+  SpikeBurst: {fileID: -3393588344840399049, guid: 1f9f9dcfaaea32b4992e5c8c9f82cfeb, type: 3}
+  Flame: {fileID: 2100000, guid: 19a2a83417eeb1f48aebbe7b10547b25, type: 2}
+  Energy: {fileID: 2100000, guid: 9d0c659503f784945a1ab9d93d8ebe70, type: 2}
+  ParticleFlame: {fileID: 2100000, guid: 6d5420cfff3df6147becd4dd0a873c21, type: 2}
+  Silhouette: {fileID: 2100000, guid: 34e9ed1de0cae2f41a1ef479b46ba65a, type: 2}
+  BoltEdge: {fileID: 2100000, guid: 9e5b20af967a15143a518a9841557005, type: 2}
+  BoltCore: {fileID: 2100000, guid: f55b63ef21e652648976032d84ee7d1f, type: 2}
+  Sources: []
+  Quality: 1
+  HeightScale: 1
+  Wind: 1
+  ChargeLevel: 0
+  Orb: {fileID: 2100000, guid: 70ad4b3d24b89684f9d3d6a8921c2bb5, type: 2}
+  OrbViolet: {fileID: 2100000, guid: ea2dc22201339eb4ba28409b8af403de, type: 2}

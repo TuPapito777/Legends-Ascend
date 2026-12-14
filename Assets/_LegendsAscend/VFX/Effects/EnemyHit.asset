@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7afc54cb06eb70479dfb612b810133a, type: 3}
+  m_Name: EnemyHit
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Vfx.VfxEffect
+  Prefab: {fileID: 6842879530217717756, guid: 984e5d0fd25574149af89c2e0258b76f, type: 3}
+  Enabled: 1
+  OverrideColor: 1
+  Color: {r: 0.7, g: 0.12, b: 2.4, a: 1}
+  Emission: 1
+  Quantity: 1
+  Duration: 0.4
+  Size: 1
+  Speed: 1
+  TrailLength: 0.18
+  Intensity: 1
+  Category: 1

@@ -1,0 +1,208 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2cd687cb864d374d82ff40edadc735e, type: 3}
+  m_Name: PlayerReaction
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Combat.CombatReactionSettings
+  CriticalSource: {fileID: 11400000, guid: b92514f09c9ab6844a3f75774bc20b4e, type: 2}
+  NormalDuration: 0.36
+  SlamSpeed: 18
+  BounceHeight: 0.6
+  Gravity: 28
+  Suspension: 0.4
+  Recovery: 0.8
+  MaximumAirHold: 2
+  NormalClips:
+  - {fileID: 7400000, guid: 55a051e4afbf9244e8a857205aa24104, type: 2}
+  - {fileID: 7400000, guid: 4ce2e39e8e56bba44a072becdb7b80a7, type: 2}
+  FaceTurnSharpness: 18
+  ReactionBlendIn: 0.06
+  VisualDuration: 0.46
+  NormalKnockback: 0.8
+  NormalRecoilDuration: 0.24
+  FootWallClearance: 0.06
+  NormalTilt: 30
+  NormalPeak: 0.18
+  ComboFlow: 1
+  ClipPeak: 0.16
+  ImpactSnap: 0.13
+  ChainStart: 0.12
+  StaggerSpeed: 0.4
+  RecoveryStart: 0.45
+  RecoverySpeed: 1.1
+  ChainBlend: 0.16
+  FlowIntensity: 0.6
+  FinisherAttacks:
+  - Sword.Basic3
+  - Forest.Claw3
+  - SwordThrow
+  FinisherKnockback: 2.4
+  FinisherIntensity: 0.75
+  CriticalFlow: 0
+  CriticalClip: {fileID: 0}
+  CritImpactStart: 0
+  CritKnockdown: 0.73
+  CritAirStart: 0.55
+  CritAirEnd: 0.95
+  CritLandStart: 1.15
+  CritLandEnd: 1.47
+  CritFloorFraction: 0.35
+  CritFadeStart: 0.6
+  ArmSpread: 0.45
+  NormalArmSpreadDegrees: 22
+  GroundKnockdownTime: 0.3
+  LyingTilt: 0
+  LyingHipHeight: 0.22
+  TiltSharpness: 16
+  HoldGravityScale: 0.3
+  HoldSinkSpeed: 0.45
+  AirHitLift: 2.2
+  JuggleMaxHeight: 0.8
+  HoverJuggle: 1
+  HoverSmoothTime: 0.16
+  FallEaseIn: 0.06
+  AirHitDip: 1.2
+  CritBlendIn: 0.12
+  AirHitKick: 14
+  AirHitRise: 0.05
+  AirHitReturn: 0.26
+  AirHitPoseNudge: 0.14
+  AirHitMinHold: 0.2
+  AirLoopDepth: 0.3
+  AirLoopPeriod: 1.4
+  CritJumpBlend: 0.14
+  CritImpactPeak: 0.37
+  CritImpactShare: 0.45
+  GroundHitKick: 0.6
+  ArcJuggle: 1
+  ArcGravity: 22
+  AirPopHeight: 0.28
+  AirKnockback: 3.2
+  CritKnockback: 4.2
+  AirPushDecay: 3.5
+  ArcMaxAirTime: 1.1
+  ArcTiltRise: 4
+  ArcTiltFall: 24
+  LaunchAttacks:
+  - Sword.Basic3
+  CriticalLaunchAttacks:
+  - SkillV.Final
+  LaunchHeight: 1.35
+  LaunchKnockback: 6.5
+  LaunchPushDecay: 2.2
+  FinisherSlide: 1
+  SlideAttacks:
+  - Forest.Claw3
+  SlideClip: {fileID: -623603649343465320, guid: cabe5a6ad530d284cb19b58871a26d7a, type: 3}
+  SlideClipStart: 0.12
+  SlideClipEnd: 0.7
+  SlideDistance: 10
+  SlideDuration: 0.9
+  SlideHoldFraction: 0.08
+  SlidePower: 3
+  SlideImpactRecoil: 16
+  SlideImpactTime: 0.08
+  SlideLean: 32
+  SlideLeanHold: 0.45
+  SlidePlantFeet: 1
+  SlideBlendIn: 0.08
+  SlideBlendOut: 0.12
+  SlideRecover: 0.04
+  SlideIgnoresPin: 1
+  SlideStopsAtLedges: 1
+  SlideMaxSpeed: 10
+  SlideEaseIn: 0.07
+  WallPoseIn: 0.055
+  WallStun: 1
+  WallStunMinSpeed: 3
+  WallStunTime: 0.52
+  WallStunCooldown: 4
+  WallRearmQuietTime: 0.8
+  WallSlamUsesFloorImpact: 0
+  WallImpactPoseTime: 0.85
+  WallImpactFloorHeadAxis: {x: 0, y: 0, z: -1}
+  WallSlamImpactTime: 0.06
+  WallSlamHoldTime: 0.18
+  WallRecoverStart: 0.45
+  WallSlamRecoverBlend: 0.12
+  WallSlamDetachTime: 0.14
+  WallSlamIdleBlend: 0.18
+  WallSlamInterruptBlend: 0.08
+  WallSlamHoldGravity: 0.08
+  WallSlamVisualSlide: 0.04
+  WallSlamRebound: 0.035
+  WallSlamCompression: 0.02
+  WallSlamHeadKick: 9
+  WallSlamClearance: 0.06
+  WallSlamMaxCorrection: 0.35
+  WallSlamSupportHeight: 0.3
+  WallLean: 10
+  WallArmSpread: 1
+  CritWallMinSpeed: 3
+  CritWallStick: 0.45
+  CritIgnoresPin: 0
+  UseLaunchClips: 1
+  FlyClip: {fileID: 7400000, guid: 676f12d370976644cab00cec1d192f4a, type: 2}
+  RecoverClip: {fileID: 7400000, guid: b2a0c7e722f6b4a4ca5042c3d16628c7, type: 2}
+  DeathClip: {fileID: 7400000, guid: ea6ba20373af25746901e083911abb07, type: 2}
+  FlyStart: 0
+  FlyEnd: 0.85
+  FlyDuration: 0.85
+  RecoverStart: 0.0667
+  RecoverEnd: 0.7333
+  RecoverDuration: 0.6
+  DeathStart: 0.3333
+  DeathEnd: 1.2333
+  DeathDuration: 0.9
+  LinkBlend: 0.14
+  RecoverIdleBlend: 0.5
+  RecoverSlideDistance: 1.22
+  RecoverSlideFollowsClip: 1
+  RecoverSlideStopTail: 0.2
+  RecoverFootIK: 0
+  RecoverExitStep: 0
+  ExitStepHeight: 0.1
+  LaunchOnLethalHit: 1
+  LethalDistance: 6
+  FlyLiftPerMeter: 0.035
+  FlyDurationScale: {x: 0.8, y: 1.15}
+  LaunchForces:
+  - Attack: Yeti.Claw3
+    Distance: 7
+  - Attack: Yeti.Special
+    Distance: 12
+  UseCritFall: 1
+  CritFallClip: {fileID: 7400000, guid: ea6ba20373af25746901e083911abb07, type: 2}
+  StandUpClip: {fileID: 7400000, guid: ea6ba20373af25746901e083911abb07, type: 2}
+  CritFallStart: 0
+  CritLinkTime: 1.2
+  CritFallFullEnd: 0
+  CritFallDuration: 0.55
+  StandStart: 0
+  StandEnd: 0.87
+  StandDuration: 0.6
+  CritFallDistance: 0.4
+  CritFallBlendIn: 0.07
+  CritLinkBlend: 0.12
+  CritIdleBlend: 0.22
+  CritStandUsesRecover: 0
+  RecoveryHitBlend: 0
+  CritBack: 0
+  CritBackDistance: 1.3
+  CritBackFly: 0.42
+  CritBackRecover: 0.55
+  CritBackSlide: 0.25
+  CritBackFlyStart: 0
+  CritBackFlyEnd: 0.7
+  IncomingHitInterrupts: 0
+  IncomingHitMinDot: 0.35
+  HitTurnMaxSpeed: 900
+  RecoverExitOverlap: 0.12

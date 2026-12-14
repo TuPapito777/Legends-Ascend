@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba8f46991bb5dcc4698d1d9e941e188a, type: 3}
+  m_Name: C_Mejorada
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.SwordFlash.SwordFlashSettings
+  ComboSpeed: 1
+  ChainFraction: 0.88
+  ComboExitTime: 0.52
+  ShockwaveRadius: 2.2
+  BlendIn: 0.025
+  BlendOut: 0.08
+  FinalClip: {fileID: 7400000, guid: 0cfd9a920f926cf41a1550e2cb9fe05d, type: 2}
+  FinalStart: 0
+  FinalImpact: 0.41
+  FinalEnd: 0.78
+  FinalSpeed: 1
+  FinalBlend: 0.06
+  ArcRadius: 2.1
+  ArcWidth: 0.45
+  ArcLife: 0.23
+  ArcIntensity: 1.6
+  Halo: {r: 1.8, g: 0.15, b: 4.2, a: 1}
+  Core: {r: 4, g: 3, b: 5, a: 1}
+  SmokeLife: 0.65
+  SmokeSize: 0.6
+  SmokeOpacity: 0.26
+  ImpactLight: 7
+  LightRange: 5
+  CameraKick: 0.012
+  FinalKick: 0.028
+  Darkness: 0.45
+  Tail: 0.8
+  InPlace: 1
+  InPlaceRadius: 3.5
+  DashSpeedMultiplier: 1.5
+  LockMovementDuringCuts: 1
+  ArcSweepFraction: 0.22
+  ArcTaper: 0.7
+  CrescentCuts: 1
+  ComboLoops: 1
+  DomeRadius: 2
+  DomeArcsPerSecond: 9
+  DomeArcWidth: 0.36
+  DomeArcLife: 0.42
+  DomeArcSpan: {x: 2, y: 3.6}
+  StarSize: 0.55
+  StarLife: 0.09
+  GlowMistRate: 25
+  GlowMistOpacity: 0.14
+  GlitterCount: 70
+  Phantom: 1
+  PhantomDuration: 1.3
+  PhantomDolly: 5.5
+  PhantomDollySnap: 0.18
+  PhantomDollyReturn: 0.45
+  VanishImpactSeconds: 0.24
+  StarsPerSecond: 9
+  PhantomDarkness: 0.72
+  AreaLight: 9
+  AreaLightRange: 8
+  DarkFogRate: 18
+  DarkFogSize: 1.2
+  DarkFogOpacity: 0.22
+  DarkFogEdgeGlow: 0.45
+  GroundGlow: 0.45
+  RisingEnergy: 0.3

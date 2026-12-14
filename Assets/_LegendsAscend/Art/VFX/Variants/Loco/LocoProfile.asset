@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51688890011451a4894cad3bcad6c530, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Vfx.Locomotion.LocoVfxProfile
+  generationVersion: 4
+  swordGlow: {fileID: 2100000, guid: 07d4c1864bb23854c98f298ae258defe, type: 2}
+  dust: {fileID: 2100000, guid: 96a73d53e9438b74eb1d00bfa1a0df96, type: 2}
+  rock: {fileID: 2100000, guid: 898c4c44e85a5594582c9236a7b75e22, type: 2}
+  air: {fileID: 2100000, guid: b82d727d511b09f42a5d785c5712a74d, type: 2}
+  trail: {fileID: 2100000, guid: 2cacc7bb40cf25747ab4055e366aedc2, type: 2}
+  energy: {fileID: 2100000, guid: efc4c9fe5782bd84281533f329b779f1, type: 2}
+  damage: {fileID: 2100000, guid: 3cf26fe4daedb3e478d528d058d4ae7b, type: 2}
+  afterimage: {fileID: 2100000, guid: 24a94f9b211aea440be85eeb73bd5d53, type: 2}
+  particlesPerChannel: 160
+  quality: 1
+  dustEnabled: 1
+  fragmentsEnabled: 1
+  trailsEnabled: 1
+  surfaceMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  footContactHeight: 0.09
+  footReleaseHeight: 0.17
+  footMaxRiseSpeed: 0.15
+  footCooldown: 0.16
+  minimumStepSpeed: 1.5
+  trailSpeed: 7
+  fallSpeed: 10
+  continuousInterval: 0.075
+  burstCooldown: 0.25
+  accelerationThreshold: 16
+  velocityChangeThreshold: 24
+  referenceSpeed: 8
+  referenceImpact: 14
+  rayDistance: 1.1
+  runStartSpeed: 4.5
+  runFullSpeed: 8
+  runDustIntensity: 0.85
+  runAirIntensity: 0
+  runGlowIntensity: 0
+  runAirCount: 2
+  neutralDust: {r: 0.53, g: 0.46, b: 0.37, a: 0.72}
+  volcanicDust: {r: 0.22, g: 0.18, b: 0.19, a: 0.8}
+  stoneDust: {r: 0.65, g: 0.59, b: 0.51, a: 0.72}
+  energyColor: {r: 0.7, g: 0.18, b: 1, a: 0.95}

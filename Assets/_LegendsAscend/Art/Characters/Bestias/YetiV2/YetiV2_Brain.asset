@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 144e57312bc0c3845a64874f5eeb5e7f, type: 3}
+  m_Name: YetiV2_Brain
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Enemies.ForestBrainSettings
+  Speed: 5.5
+  WalkSpeed: 3.5
+  Acceleration: 26
+  Detection: 45
+  AlertOnHit: 1
+  AttackDistance: 0.82
+  ReactionTime: 0.15
+  Repath: 0.2
+  Precision: 0.22
+  BetweenCombos: 3
+  Aggressiveness: 0.55
+  Prediction: 0.1
+  PunishWindow: 1
+  ReactionVariation: 0.07
+  TurnSpeed: 420
+  Memory: 2.5
+  SearchSeconds: 6
+  Gravity: 25
+  MaxJumpDistance: 5
+  MaxJumpHeight: 2.5
+  MaxWallHeight: 4.2
+  MatchTargetSpeed: 1
+  MaxFollowSpeed: 7
+  FollowSpeedFactor: 1.05
+  FollowDuringCooldown: 1
+  FollowDistance: 1.2
+  Coordinate: 1
+  TokenGap: 0.5
+  FeintEvery: 4.5
+  RetreatChance: 0.35
+  RetreatSeconds: 0.55
+  RetreatSpeed: 4.5
+  QueueTimeout: 4
+  SquadTactics: 1
+  ShoutRadius: 20
+  HearRadius: 9
+  HearSpeed: 5.5
+  AmbushChance: 0.45
+  AmbushMinDistance: 11
+  PounceDistance: 6.5
+  AmbushMaxWait: 9
+  PounceBoost: 1.35
+  InterceptSpeed: 5
+  InterceptLead: 1.1
+  BlindSpotPriority: 3
+  EvadeChance: 0.4
+  LowHealthPressure: 1.3
+  PreferThrower: 0
+  ThrowerStandOff: 3.5
+  Throws: 1
+  ThrowMinDistance: 4.5
+  ThrowMaxDistance: 18
+  ThrowCooldown: 5.5
+  ThrowSquadGap: 1.6
+  ThrowTelegraph: 0.6
+  ThrowFlight: 0.85
+  ThrowDamage: 10
+  ThrowRadius: 1.2

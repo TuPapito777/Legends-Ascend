@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc466b5bacc60544d884ec67b7916157, type: 3}
+  m_Name: HachaGlacial
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Enemies.ForestComboSettings
+  Controller: {fileID: 0}
+  PlaybackSpeed: 0.63
+  StepInDistance: 20
+  StepInSpeed: 4.5
+  MaxAttackersPerTarget: 1
+  WaitRing: 4.784
+  Clips:
+  - {fileID: -623603649343465320, guid: 55beb1b430772aa4389fe3b020205452, type: 3}
+  - {fileID: -623603649343465320, guid: ffeed04dcb75af74c8782e18bbd725c8, type: 3}
+  - {fileID: -623603649343465320, guid: a7681b59c9eac414ea490b871c652b33, type: 3}
+  ContactStart:
+  - 0.268
+  - 0.236
+  - 0.365
+  ContactEnd:
+  - 0.326
+  - 0.31
+  - 0.46
+  ChainAt:
+  - 0.414
+  - 0.386
+  - 0.91
+  Damage:
+  - 18
+  - 20
+  - 30
+  Telegraph: 0.32
+  FacingAngle: 56
+  Range: 16
+  ClawRadius: 1.265
+  LastPush: 5
+  Cooldown: 1.5
+  Blend: 0.08
+  CriticalChance:
+  - 0
+  - 0
+  - 0
+  AttackPrefix: Minotauro.Hacha
+  LaunchOnLast: 0

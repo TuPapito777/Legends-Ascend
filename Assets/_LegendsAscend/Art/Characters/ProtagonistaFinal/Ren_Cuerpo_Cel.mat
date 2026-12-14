@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Ren_Cuerpo_Cel
+  m_Shader: {fileID: 4800000, guid: 546b109c431f4328a256d797cf731c8d, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 96dbcd5b06fe339468363163fb19613d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FaceAtlas:
+        m_Texture: {fileID: 2800000, guid: de76eb9e43c041298e1901cb07501eaa, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AdditionalLightStrength: 0.45
+    - _AmbientFill: 0.25
+    - _Cull: 2
+    - _LightColorInfluence: 0
+    - _HairSpecular: 0
+    - _SmoothHull: 0
+    - _OutlineWidth: 1.75
+    - _ReceiveShadowStrength: 1
+    - _RimPower: 8
+    - _RimStrength: 0.06
+    - _ShadowSoftness: 0.005
+    - _ShadowThreshold: 0.05
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _EyeRegion: {r: 265, g: 354, b: 2, a: 0}
+    - _EyeTile: {r: 0, g: 0, b: 384, a: 160}
+    - _FaceBasisU: {r: -2350, g: 328, b: 1923, a: 0}
+    - _FaceBasisV: {r: 582, g: 1360, b: -232, a: 0}
+    - _FaceFadeFootprint: {r: 2, g: 5, b: 0, a: 0}
+    - _FaceFrames: {r: 0, g: 0, b: 0, a: 0}
+    - _MouthRegion: {r: 317, g: 423, b: 1.65, a: 0}
+    - _MouthTile: {r: 384, g: 0, b: 128, a: 80}
+    - _OutlineColor: {r: 0.075, g: 0.065, b: 0.09, a: 1}
+    - _RimColor: {r: 1, g: 0.93, b: 0.85, a: 1}
+    - _ShadowColor: {r: 0.61, g: 0.65, b: 0.80, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

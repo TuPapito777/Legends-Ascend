@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d62c0fc5744dfe243abd85c3d30d93d3, type: 3}
+  m_Name: FistCSettings
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.FistC.FistCSettings
+  Binding: <Keyboard>/c
+  Forward: {fileID: -623603649343465320, guid: de3bebf8d5b61894c809d69b21d81408, type: 3}
+  Backward: {fileID: -623603649343465320, guid: f95af9db9eb1cd146beae22d2a0522f3, type: 3}
+  Left: {fileID: -623603649343465320, guid: af8953afaf31ed147ad7e819e3ae68d3, type: 3}
+  Right: {fileID: -623603649343465320, guid: d8addad81161f584aa00ff1490bd470c, type: 3}
+  Distance: 12
+  MoveEnd: 0.94
+  EaseOut: 1.45
+  PlaybackSpeed: 2.82
+  BlendIn: 0.05
+  RecoveryStart: 0.62
+  BlendOut: 0.1
+  Cooldown: 0.1
+  BlockedRatio: 0.3

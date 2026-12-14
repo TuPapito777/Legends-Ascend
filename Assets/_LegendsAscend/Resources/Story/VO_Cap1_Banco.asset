@@ -1,0 +1,225 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 822178fcfe1777c48b920c43bc32ceda, type: 3}
+  m_Name: VO_Cap1_Banco
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Story.StoryVoiceBank
+  Lines:
+  - Id: CAP_004
+    Speaker: "Capit\xE1n"
+    Text: "Arriba, cargador. Es hora de la excursi\xF3n."
+    Clip: {fileID: 8300000, guid: 0eeb7b7785413554a8f66a89a8f01c85, type: 3}
+  - Id: REN_001
+    Speaker: Ren
+    Text: "\u2026Otra vez ese sue\xF1o."
+    Clip: {fileID: 8300000, guid: 900a7bc601fad684aad238cbdbda11e8, type: 3}
+  - Id: CAP_005
+    Speaker: "Capit\xE1n"
+    Text: "Sue\xF1a en tu tiempo libre. Recoge las mochilas y al\xEDstate. Los novatos
+      ya est\xE1n abajo, en el lago."
+    Clip: {fileID: 8300000, guid: 73d8765bc824a414db1956ad5762e2d5, type: 3}
+  - Id: REN_010
+    Speaker: Ren
+    Text: "S\xED, capit\xE1n."
+    Clip: {fileID: 8300000, guid: eef19cf4221d97b48b6f98a22e7cbd82, type: 3}
+  - Id: SOR_006
+    Speaker: Sora
+    Text: "\xA1Ren! \xA1El \xFAltimo en llegar al lago invita a la cena!"
+    Clip: {fileID: 8300000, guid: 2feab041dc7c4564085c66c388151913, type: 3}
+  - Id: REN_011
+    Speaker: Ren
+    Text: "Le promet\xED al abuelo volver antes de que se enfr\xEDe."
+    Clip: {fileID: 8300000, guid: 92d595476126f9942a7973a4f9e6f186, type: 3}
+  - Id: DAR_001
+    Speaker: Daren
+    Text: "\xBFEl cargador llega antes que nosotros? Qu\xE9 verg\xFCenza."
+    Clip: {fileID: 8300000, guid: 36d1d3dfc50b1ff43812b4e14c130953, type: 3}
+  - Id: CAP_006
+    Speaker: "Capit\xE1n"
+    Text: 'Estamos todos. Las reglas son sencillas: llegamos a la entrada de la torre,
+      miramos y volvemos. Nadie entra.'
+    Clip: {fileID: 8300000, guid: 55ebeb7f2b3820f46a7d64b4e99e6663, type: 3}
+  - Id: MIL_001
+    Speaker: Milo
+    Text: "\xBFY si aparece algo?"
+    Clip: {fileID: 8300000, guid: 7ba402338b7a8c74c973cc4a107fe061, type: 3}
+  - Id: CAP_002_b
+    Speaker: "Capit\xE1n"
+    Text: "Corran. Para eso estoy yo. Y t\xFA no pierdas las mochilas."
+    Clip: {fileID: 8300000, guid: 6742924d22144c245b65434bd710e05a, type: 3}
+  - Id: VAE_001
+    Speaker: Vael
+    Text: "Diez a\xF1os\u2026 y sigue oliendo a humano este sitio."
+    Clip: {fileID: 8300000, guid: 6e61423aa0b12104eaa07a04cd8f5e0c, type: 3}
+  - Id: CAP_003
+    Speaker: "Capit\xE1n"
+    Text: "\xA1Formaci\xF3n! \xA1Novatos, detr\xE1s de m\xED!"
+    Clip: {fileID: 8300000, guid: 53e49f33bc19aa947b0aee841155c564, type: 3}
+  - Id: VAE_002
+    Speaker: Vael
+    Text: "\xBFOh? No est\xE1 mal\u2026 para uno de ellos."
+    Clip: {fileID: 8300000, guid: 20d9bbb893c454747819f4d601752bf8, type: 3}
+  - Id: VAE_003
+    Speaker: Vael
+    Text: "\xBFCargador? \xBFEsto es lo que hicieron contigo? \xBFNo me reconoces\u2026
+      hermanito?"
+    Clip: {fileID: 8300000, guid: b15c8d1402ceac042b01c8ebf097dec5, type: 3}
+  - Id: REN_005
+    Speaker: Ren
+    Text: "\u2026\xBFHermano? Yo no tengo\u2026"
+    Clip: {fileID: 8300000, guid: f058202ee22fc60438510c3056a3a1a1, type: 3}
+  - Id: CAP_007
+    Speaker: "Capit\xE1n"
+    Text: "\xA1Ren! \xA1Corre a la aldea! \xA1Mete a todos en la casa grande!"
+    Clip: {fileID: 8300000, guid: 41470b6808f6db3439aac41690715519, type: 3}
+  - Id: VAE_020
+    Speaker: Vael
+    Text: Eso. Corre. Hazlo divertido.
+    Clip: {fileID: 8300000, guid: dd85d9fcff8980d4d82160c73b31f8ed, type: 3}
+  - Id: VAE_005
+    Speaker: Vael
+    Text: "\xBFEsto es lo que te ense\xF1aron? \xBFA huir y a cargar mochilas?"
+    Clip: {fileID: 8300000, guid: 41195502a984c6445ba5c25e0ee632c2, type: 3}
+  - Id: VAE_006
+    Speaker: Vael
+    Text: "Mientras t\xFA jugabas a ser humano, yo me qued\xE9 all\xED arriba."
+    Clip: {fileID: 8300000, guid: a9c2e1427896a3a42b225446213b60f9, type: 3}
+  - Id: VAE_007
+    Speaker: Vael
+    Text: "\xC9l nunca dej\xF3 de buscarte. \xBFSabes lo que eso significa para m\xED?"
+    Clip: {fileID: 8300000, guid: 7446aba5184558c4fa2ed8c564d576ea, type: 3}
+  - Id: REN_012
+    Speaker: Ren
+    Text: "\xA1A la casa grande! \xA1Todos adentro!"
+    Clip: {fileID: 8300000, guid: 39e3c8b00f348a440931fad8667ce5d1, type: 3}
+  - Id: VAE_021
+    Speaker: Vael
+    Text: "\xBFProteges a los que nunca te quisieron? Qu\xE9 tierno."
+    Clip: {fileID: 8300000, guid: 4b8345248c596d14d8a65b5b22b1ce7c, type: 3}
+  - Id: VAE_022
+    Speaker: Vael
+    Text: "Seguro que nadie en esta ciudad te quer\xEDa. Ni siquiera te dejaron llevar
+      una espada."
+    Clip: {fileID: 8300000, guid: 0ca30deab261e2b4ba06cac107fbb379, type: 3}
+  - Id: HAR_005
+    Speaker: Haro
+    Text: "Al\xE9jate de \xE9l."
+    Clip: {fileID: 8300000, guid: 77b964668ad520b478b06ac04caba558, type: 3}
+  - Id: VAE_008
+    Speaker: Vael
+    Text: "Esa cicatriz\u2026 T\xFA estabas all\xED aquella noche. T\xFA fuiste quien
+      se lo llev\xF3."
+    Clip: {fileID: 8300000, guid: bf8bc498fde5b1c438f3e01fca1bacd1, type: 3}
+  - Id: HAR_006
+    Speaker: Haro
+    Text: "Era un ni\xF1o encerrado en una jaula."
+    Clip: {fileID: 8300000, guid: b42eaa2313ff8d541badf5040ac83cc2, type: 3}
+  - Id: VAE_009
+    Speaker: Vael
+    Text: Era nuestro.
+    Clip: {fileID: 8300000, guid: 0013d35c643f9f34ea3a8ebeb140351c, type: 3}
+  - Id: VAE_010
+    Speaker: Vael
+    Text: "\xBFEste viejo era tu familia? Te recogi\xF3 como a un perro herido."
+    Clip: {fileID: 8300000, guid: 82f4fbc9246d6bc4f9d04c9eecbaf61b, type: 3}
+  - Id: HAR_007
+    Speaker: Haro
+    Text: "No s\xE9 qui\xE9n eras. Pero desde hoy te llamas Ren. Y esta es tu casa."
+    Clip: {fileID: 8300000, guid: 94c76348d5a12b9448e73c877be6aea7, type: 3}
+  - Id: VAE_023
+    Speaker: Vael
+    Text: "Siempre fuiste un extra\xF1o aqu\xED."
+    Clip: {fileID: 8300000, guid: 4e34b53270b079f4d9f46aecaba3aeb1, type: 3}
+  - Id: WAL_001
+    Speaker: Vecina
+    Text: "No es de aqu\xED."
+    Clip: {fileID: 8300000, guid: 4c6ea2c13b3b8024db20aee5b68ff9c9, type: 3}
+  - Id: WAL_002
+    Speaker: Vecino
+    Text: Lo trajeron de la torre.
+    Clip: {fileID: 8300000, guid: 8e7bd29f61d36a947863d409d418625c, type: 3}
+  - Id: HAR_008
+    Speaker: Haro
+    Text: "Es mi nieto. Quien tenga algo que decir, que me lo diga a m\xED."
+    Clip: {fileID: 8300000, guid: 8aa8781c87dba5e4fbfcfe66b400f53d, type: 3}
+  - Id: HAR_009
+    Speaker: Haro
+    Text: "Ren\u2026 la guardia\u2026"
+    Clip: {fileID: 8300000, guid: 55d0d2176583c1b4b976a80555a6d2ec, type: 3}
+  - Id: HAR_010
+    Speaker: Haro
+    Text: La guardia alta. La espada no sirve para odiar, sirve para proteger a los
+      tuyos.
+    Clip: {fileID: 8300000, guid: 7fb7f3fc9cb8349478f188e6eb2c3ac7, type: 3}
+  - Id: HAR_011
+    Speaker: Haro
+    Text: "\u2026alta."
+    Clip: {fileID: 8300000, guid: 1b8160e34a0cc574fb9323a2cadb5cc9, type: 3}
+  - Id: VAE_012
+    Speaker: Vael
+    Text: "Ah\xED est\xE1. Eso es lo que \xE9l quer\xEDa ver."
+    Clip: {fileID: 8300000, guid: e05545673418d7847b40ce7d459ae989, type: 3}
+  - Id: REN_006
+    Speaker: Ren
+    Text: Te voy a matar.
+    Clip: {fileID: 8300000, guid: 165a0ed1d99f7ff48864b98215550905, type: 3}
+  - Id: VAE_024
+    Speaker: Vael
+    Text: Primero juega con mis mascotas.
+    Clip: {fileID: 8300000, guid: 610c1d86d2f67cb4ab72fa3ec885ba1c, type: 3}
+  - Id: TAV_001_b
+    Speaker: Tavi
+    Text: "\xBFRen? \xBFEl cargador? \xBFQu\xE9 te pas\xF3 en los brazos?"
+    Clip: {fileID: 8300000, guid: d59d1eaf11cc1f24abb101640191516c, type: 3}
+  - Id: REN_013
+    Speaker: Ren
+    Text: "No lo s\xE9. Entren a la casa. Ahora."
+    Clip: {fileID: 8300000, guid: 7f903e76e2633fe44863c258dd10b42f, type: 3}
+  - Id: VAE_014
+    Speaker: Vael
+    Text: "\xBFYa? Qu\xE9 r\xE1pido aprendes. Igual que antes."
+    Clip: {fileID: 8300000, guid: e34c827e6e38aca498681e9ee35e3e1a, type: 3}
+  - Id: REN_008
+    Speaker: Ren
+    Text: "\xA1C\xE1llate!"
+    Clip: {fileID: 8300000, guid: d251af546d56fdc48bde0c90a9542103, type: 3}
+  - Id: VAE_015
+    Speaker: Vael
+    Text: "\u2026Interesante."
+    Clip: {fileID: 8300000, guid: eabc1f53f7d5cf0429854e4def37fb10, type: 3}
+  - Id: HAR_012
+    Speaker: Haro
+    Text: La guardia alta.
+    Clip: {fileID: 8300000, guid: 4992f7306152b1c4cbe779e436a28dc5, type: 3}
+  - Id: VAE_016
+    Speaker: Vael
+    Text: "\xBFDorado\u2026? Eso no lo ten\xEDas antes."
+    Clip: {fileID: 8300000, guid: 7aab7d5ac8876184eab334dac1a92f70, type: 3}
+  - Id: SOR_007
+    Speaker: Sora
+    Text: "Somos dos. \xBFSeguro que quieres seguir?"
+    Clip: {fileID: 8300000, guid: 2de0b60e32d3b1d44905408ef569d7a1, type: 3}
+  - Id: VAE_018
+    Speaker: Vael
+    Text: "Hoy no. \xC9l a\xFAn no est\xE1 listo."
+    Clip: {fileID: 8300000, guid: d22f81cac799d0041ac9df8c8553afa9, type: 3}
+  - Id: VAE_019
+    Speaker: Vael
+    Text: "Me divertir\xE9 contigo despu\xE9s\u2026 hermanito."
+    Clip: {fileID: 8300000, guid: a270e09dd039bc34293fcf18b46cc18f, type: 3}
+  - Id: HAR_013
+    Speaker: Haro
+    Text: "Si alg\xFAn d\xEDa preguntas de d\xF3nde vienes, empieza por aqu\xED."
+    Clip: {fileID: 8300000, guid: 841ae27df042d6441a1835e3274f4b2c, type: 3}
+  - Id: REN_009_b
+    Speaker: Ren
+    Text: "Vael\u2026 Voy por ti."
+    Clip: {fileID: 8300000, guid: 8e39188cde36a0e47a5768e145c1e8f7, type: 3}

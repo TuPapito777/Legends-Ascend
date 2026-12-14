@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5947223c42ff7b641a024ec3e6e72bbd, type: 3}
+  m_Name: ZVfx_High
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.SwordThrow.Vfx.ZVfxProfile
+  Energy: {r: 1.7, g: 0.04, b: 4.2, a: 1}
+  Core: {r: 3.2, g: 0.35, b: 6, a: 1}
+  Dark: {r: 0.012, g: 0.001, b: 0.06, a: 0.9}
+  RedAccent: {r: 0.22, g: 0.01, b: 0.5, a: 1}
+  Intensity: 0.82
+  ParticleMultiplier: 1
+  TrailTime: 0.32
+  TrailLength: 4
+  ChargeDuration: 0.35
+  FlashDuration: 0.16
+  ImpactDuration: 0.35
+  TransformationDuration: 0.16
+  ReappearDuration: 0.22
+  RecallDuration: 0.25
+  ImpactScale: 0.72
+  ShockwaveIntensity: 0.8
+  DragonIntensity: 0.9
+  CameraImpulse: 0.008
+  ProximityRadius: 2
+  ProximityMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  GroundMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  Charge: 1
+  Release: 1
+  FlightTrail: 1
+  Impact: 1
+  Transformation: 1
+  DragonTrail: 1
+  DragonParticles: 1
+  Reappear: 1
+  FinalSlash: 1
+  FinalImpact: 1
+  Recall: 1
+  AutoReturn: 1
+  CameraImpulseEnabled: 0
+  Quality: 2

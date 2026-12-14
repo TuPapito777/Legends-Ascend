@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 580569d5e0ab22248ad217228f4edb89, type: 3}
+  m_Name: FistZSettings
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.FistZ.FistZSettings
+  Binding: <Keyboard>/z
+  PoseClip: {fileID: -623603649343465320, guid: 2131055e85f228b43ae3cf1495a9e47c, type: 3}
+  PunchClip: {fileID: -623603649343465320, guid: 2881e81d48412c448ae3cdb356f68ee5, type: 3}
+  MaxRange: 16
+  AimAngle: 40
+  DistanceWeight: 1.5
+  HitMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  WindupTime: 0.1
+  PoseBlendIn: 0.06
+  VanishTime: 0.07
+  PunchSpeed: 1.8
+  PunchImpactTime: 0.133
+  PunchCrossfade: 0.05
+  HitStop: 0.06
+  ReturnDelay: 0.1
+  RecoverTime: 0
+  BlendOut: 0.2
+  Cooldown: 3
+  StateTimeout: 3
+  ArriveGap: 0.3
+  Damage: 18
+  HitRadius: 0.9
+  HitForward: 0.8
+  ReturnGap: 1.2
+  MaxReturnDistance: 14
+  StunAfterLanding: 2
+  ReturnPoseHold: 0.28
+  ReturnPoseCrossfade: 0.06
+  CancelBlend: 0.07
+  BufferInvoke: 1
+  PullDuration: 0.55
+  MaxPull: 12
+  StunTime: 2.5
+  CameraFollowSharpness: 3

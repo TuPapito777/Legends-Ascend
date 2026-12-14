@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b2790d84e068bf469aaaf0a29d0713a, type: 3}
+  m_Name: FistXSettings
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.FistX.FistXSettings
+  Binding: <Keyboard>/x
+  PunchClip: {fileID: -623603649343465320, guid: e90a74b5ce2546e4adfae8f341e4cf82, type: 3}
+  ChargeTime: 1.15
+  MaxHold: 4
+  ChargePoseStart: 0
+  ChargePoseEnd: 0.2
+  PoseBlendIn: 0.12
+  MinRange: 5
+  MaxRange: 26
+  AimMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  VanishTime: 0.12
+  DropHeight: 3.2
+  DropTime: 0.19
+  ImpactTime: 0.4
+  MinRadius: 2.5
+  MaxRadius: 4.5
+  MinDamage: 20
+  MaxDamage: 45
+  StunTime: 1.5
+  HitStop: 0.08
+  RecoverTime: 0.3
+  BlendOut: 0.25
+  Cooldown: 4
+  StateTimeout: 3
+  CameraFollowSharpness: 7
+  DarkenTo: 0.38
+  LightRestoreTime: 0.6
+  RockMesh: {fileID: -4098109209165125950, guid: c8cf9ba069f280340bfedaf1b9408479, type: 3}
+  RockMaterial: {fileID: 2100000, guid: 0ab7242d0de4df842bdddbcf19271043, type: 2}
+  MaxRocks: 30

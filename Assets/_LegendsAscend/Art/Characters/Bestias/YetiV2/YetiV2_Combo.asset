@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc466b5bacc60544d884ec67b7916157, type: 3}
+  m_Name: YetiV2_Combo
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Enemies.ForestComboSettings
+  Controller: {fileID: 9100000, guid: a3c3b46313f77d0429fa017fe83db62a, type: 2}
+  PlaybackSpeed: 1.6
+  StepInDistance: 1.43
+  StepInSpeed: 4.5
+  MaxAttackersPerTarget: 1
+  WaitRing: 5.4079995
+  Clips:
+  - {fileID: -623603649343465320, guid: 92dcdcdb6d1baef4ba6bc94ae2992898, type: 3}
+  - {fileID: -623603649343465320, guid: 1ad2251238e748a44ada24156675b7d5, type: 3}
+  - {fileID: -623603649343465320, guid: 1da8e04e1b04aa34586cd136957fcf49, type: 3}
+  ContactStart:
+  - 0.88
+  - 0.8
+  - 0.95
+  ContactEnd:
+  - 1.04
+  - 1.04
+  - 1.2
+  ChainAt:
+  - 1.08
+  - 1.08
+  - 1.75
+  Damage:
+  - 9
+  - 9
+  - 15
+  Telegraph: 0.3
+  FacingAngle: 20
+  Range: 2.34
+  ClawRadius: 1.43
+  LastPush: 5
+  Cooldown: 0.5
+  Blend: 0.08
+  CriticalChance:
+  - 0
+  - 0
+  - 0
+  AttackPrefix: Yeti.Claw
+  LaunchOnLast: 1

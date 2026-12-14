@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae86269d1a0d309409b7394297731070, type: 3}
+  m_Name: Inicio_Asteria
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Story.AsteriaOpeningConfig
+  Enabled: 1
+  PlayInEditor: 1
+  RepeatInEditor: 1
+  TreeName: lush_green_tree_8
+  TreeFallback: {x: -211.08, y: 2.06, z: -43.66}
+  RestSide: {x: 0.6, y: 0, z: -0.75}
+  ShotDirection: {x: -0.75, y: 0, z: -0.6}
+  TrunkGap: 0.05
+  RestingState: 
+  StandUpState: 
+  StandUpSeconds: 1.2
+  CityGate: {x: 0, y: 0, z: -110}
+  GateRadius: 9
+  CityCenter: {x: 0, y: 0, z: 0}
+  CityRadius: 95
+  TownCenter: {x: 0, y: 0, z: -17.5}
+  CenterRadius: 8
+  Cast: {fileID: 11400000, guid: b556169e9b166c34c8ff5ffd641fc253, type: 2}
+  StepTimeout: 45

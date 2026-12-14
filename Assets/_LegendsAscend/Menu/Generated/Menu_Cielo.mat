@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Menu_Cielo
+  m_Shader: {fileID: 4800000, guid: bfbd24f1cc2c4b04eaf510b72c8f9451, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _Velocidad: 0.012
+    m_Colors:
+    - _Abismo: {r: 0.54999995, g: 0.43999997, b: 0.58, a: 1}
+    - _Cenit: {r: 0.06999998, g: 0.09999997, b: 0.29999998, a: 1}
+    - _DirSol: {r: 0.3825619, g: 0.15484649, b: 0.9108617, a: 0}
+    - _Horizonte: {r: 1, g: 0.62, b: 0.37999994, a: 1}
+    - _Medio: {r: 0.35999998, g: 0.35999998, b: 0.68, a: 1}
+    - _NubeLuz: {r: 1, g: 0.8, b: 0.65999997, a: 1}
+    - _NubeSombra: {r: 0.41999996, g: 0.31999996, b: 0.56, a: 1}
+    - _Sol: {r: 1.6, g: 1.15, b: 0.7, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

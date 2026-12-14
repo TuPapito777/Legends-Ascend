@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03ade64df0911d54a91211e6a2aaf2a7, type: 3}
+  m_Name: SkillV_EffectsProfile
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.Vfx.Ascension.AscensionVfxProfile
+  Duration: 4.6
+  GatherEnd: 1.35
+  FlashAt: 1.35
+  EruptionEnd: 2.5
+  ExplosionAt: 4
+  ImpactFrameSeconds: 0.08
+  ShockwaveTimes:
+  - 1.35
+  - 1.65
+  - 2
+  - 2.5
+  - 4
+  DarkImpactLead: 0.14
+  DarkImpactSeconds: 0.05
+  DarkImpactInvert: 0
+  KeepPersistentAura: 0
+  KeepPersistentFog: 0
+  PersistentLightning: 0.4
+  PersistentLightningBoost: 1.7
+  PersistentLightningWidth: 1.6
+  PersistentBoltColor: {r: 2.2, g: 0.25, b: 4.5, a: 1}
+  PersistentGlowColor: {r: 2.4, g: 0.35, b: 4.8, a: 1}
+  PersistentRimGlow: 0.5
+  AuraHeight: 2.7
+  AuraRadius: 0.85
+  PersistentAuraScale: 0.48
+  PersistentAuraRadius: 0.5
+  ColumnRadiusMin: 1
+  ColumnRadiusMax: 4.2
+  ColumnHeight: 8
+  ShockwaveRadius: 8
+  ExplosionShockwaveRadius: 15
+  GroundGlowRadius: 5
+  ChargeEdge: {r: 0.45, g: 0.22, b: 3.2, a: 1}
+  ChargeMid: {r: 1.7, g: 0.12, b: 3, a: 1}
+  ChargeCore: {r: 2.6, g: 0.35, b: 3, a: 1}
+  ChargeBolt: {r: 0.8, g: 0.55, b: 4, a: 1}
+  ChargeBoltRed: {r: 2.6, g: 0.25, b: 3.4, a: 1}
+  ChargeGround: {r: 1.7, g: 0.12, b: 2.8, a: 1}
+  ChargeLight: {r: 0.6, g: 0.18, b: 1, a: 1}
+  FinalAuraGold: 0
+  TattooAscended: {r: 3.2, g: 0.45, b: 6, a: 1}
+  GoldEdge: {r: 1.8, g: 0.45, b: 0.03, a: 1}
+  GoldMid: {r: 3.4, g: 1.8, b: 0.3, a: 1}
+  GoldCore: {r: 5, g: 3.4, b: 1, a: 1}
+  GoldBolt: {r: 4, g: 2.6, b: 0.6, a: 1}
+  GoldLight: {r: 1, g: 0.72, b: 0.28, a: 1}
+  AuraIntensity: 1.6
+  PersistentAuraIntensity: 0.6
+  PersistentAuraBlack: 0.95
+  PersistentAuraDarkness: 0.85
+  GroundDarkness: 0
+  AuraRootDarkness: 0.85
+  FogDarkness: 0.92
+  FogEdgeColor: {r: 0.6, g: 0.08, b: 1.2, a: 1}
+  FogEdgeIntensity: 0.55
+  FogRate: 60
+  TransformationFogRate: 70
+  FogSizeMin: 0.28
+  FogSizeMax: 0.5
+  WispRate: 70
+  LightningIntensity: 0
+  GroundIntensity: 0.8
+  PointLightIntensity: 8
+  EnvironmentDarkening: 0.35
+  ClimaxExposure: -0.5
+  ClimaxBloom: 1.2
+  PersistentBloom: 0.5
+  Distortion: 0.03
+  CharacterSilhouette: 0.3
+  TattooIntensity: 2.2
+  PersistentTattoo: 1.6
+  MaxShake: 0.08
+  ExplosionFovPunch: 7
+  GatherDolly: 0.8
+  EruptionDolly: 2.6
+  DollySnapSeconds: 0.14
+  DollyReturnSeconds: 1.1
+  ScreenVignette: 0.4
+  ScreenSlashes: 0.1
+  FlashStrength: 1
+  ColumnBolts: 0
+  ArcBolts: 0
+  OrbitRings: 1
+  MaxStreamParticles: 250

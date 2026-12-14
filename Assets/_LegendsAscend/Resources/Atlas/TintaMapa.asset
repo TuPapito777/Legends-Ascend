@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1be17da538822584d8d48609c5f565ac, type: 3}
+  m_Name: TintaMapa
+  m_EditorClassIdentifier: Assembly-CSharp::LegendsAscend.UI.Radial.RadialMenuTheme
+  panel: {r: 0.025, g: 0.022, b: 0.032, a: 0.97}
+  selected: {r: 0.65, g: 0.025, b: 0.055, a: 1}
+  edge: {r: 0.36, g: 0.3, b: 0.34, a: 0.8}
+  accent: {r: 1, g: 0.17, b: 0.22, a: 1}
+  text: {r: 0.96, g: 0.92, b: 0.88, a: 1}
+  muted: {r: 0.6, g: 0.56, b: 0.59, a: 1}
+  backdrop: {r: 0, g: 0, b: 0, a: 0.32}
+  radius: 300
+  holeRatio: 0.38
+  gapDegrees: 4
+  roughness: 5
+  selectedOffset: 10
+  animationSeconds: 0.6
+  fontSize: 22
+  font: {fileID: 0}
+  wheelTilt: 18
+  sectorTilt: 24
+  selectedScale: 1.08
+  wheelParallax: 12
+  selectionSmoothTime: 0.14
+  openingFold: 64
+  openingStagger: 0.025
+  animatedInk: 1
+  inkParticleCount: 96
+  inkDrift: 42
+  inkSpeed: 0.75
+  inkOpacity: 0.65
+  selectionFlash: 0.55
+  openingSound: {fileID: 8300000, guid: 6b6ee4a0076ccee4483ed6242abe27e9, type: 3}
+  openingVolume: 0.8
